@@ -7,3 +7,4 @@ os
 dotenv
 smtplib
 selenium
+Flask
