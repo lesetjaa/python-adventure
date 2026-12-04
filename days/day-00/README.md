@@ -28,8 +28,12 @@ The folder layout follows a hybrid approach:
 - This folder structure and documentation was generated with AI assistance to establish a clean, scalable format.
 - Adapted from best practices for project-based learning logs.
 
-## Command to initiate a day
+## Start a new day
+
+From the repository root, run:
 
 ```sh
-cd days && mkdir day-<day-number> && cd day-<day-number> && touch NOTES.md README.md && mkdir scripts/ && cd scripts/ && touch main.py
+bash scripts/new-day.sh
 ```
+
+The script asks for the day number, creates the day's folders and starter files, and fills in a README template to edit.
