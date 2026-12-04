@@ -23,8 +23,8 @@ if [[ -e "$day_dir" || -L "$day_dir" ]]; then
   exit 1
 fi
 
-mkdir -p "$day_dir/app" "$day_dir/scripts"
-touch "$day_dir/NOTES.md" "$day_dir/app/main.py" "$day_dir/scripts/main.py"
+mkdir -p "$day_dir/app" "$day_dir/scripts" "$day_dir/project"
+touch "$day_dir/NOTES.md" "$day_dir/app/main.py" "$day_dir/scripts/main.py" "$day_dir/project/main.py"
 
 cat > "$day_dir/README.md" <<EOF
 # Day $day_number — [Topic]
@@ -33,12 +33,13 @@ cat > "$day_dir/README.md" <<EOF
 
 ## Summary
 
-[Briefly describe what you worked on and what you built.]
+- [Briefly describe what you worked on and what you built.]
 
 ## Repository Structure
 
 - \`app/\` — project files.
 - \`scripts/\` — standalone scripts and exercises.
+- \`project/\` — Goal project.
 
 ## Key files
 
@@ -52,3 +53,4 @@ cat > "$day_dir/README.md" <<EOF
 EOF
 
 printf 'Created %s. Edit %s/README.md to fill in the details.\n' "$day_dir" "$day_dir"
+cd "$day_dir"

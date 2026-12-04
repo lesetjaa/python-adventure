@@ -222,3 +222,4 @@ __marimo__/
 .DS_STORE
 browser.json
 chrome_profile
+.sass-cache
