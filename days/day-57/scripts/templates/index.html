@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+</head>
+
+<body>
+    <h1>Hello World</h1>
+    <h2>{{ 5 * 6 }}</h2>
+    <h3>Random number: {{ num }}</h3>
+    <a href="{{ url_for('get_blog', 3) }}">Go to Blog</a>
+</body>
+<!-- TODO - create a dynamic year date that will show the current year for a footer, copyright paragraph-->
+<footer>
+    <p>
+        Copyright {{ year }}. Built by Lesetja.
+    </p>
+</footer>
+
+</html>
