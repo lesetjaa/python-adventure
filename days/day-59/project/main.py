@@ -7,7 +7,6 @@ URL = "https://api.npoint.io/2525b7c9201b8d10a8b3"
 
 response = requests.get(url=URL)
 data = response.json()
-print(data)
 all_posts = [Post(
     post['id'],
     post['title'],
